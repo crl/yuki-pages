@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 首页卡片按这里的顺序排列。id 必须唯一，保留原编号可让旧链接继续生效。
+     文字中的 & 写成 &amp;，小于号写成 &lt;。图片路径相对于网站目录。 -->
+<cards site="Carl">
+  <labels count="{count} medias" close="close" show="show detail" hide="hide detail"
+          previous="Previous page" next="Next page" drag="Drag" loading="Loading"
+          play="Play" pause="Pause" seek="Seek" />
+  <menu sort="SORT cards" shuffle="SHUFFLE cards" on="Sound on" off="Sound off"
+        title="Sort or shuffle cards" copyright=":::::: &#160;© {site} 2005 &#160;::::::" other="Kiute"
+        help="Click the color to open. Drag the white part to spin. Right-click for options." />
+
+  <!-- 文字卡可用 p、strong、em、a、img、br，class="large" 使用大号字。 -->
+  <article id="817" label="{site}" color="#619f1c" width="290" height="490">
+      <p class="large">This is <a href="./index.html">{site}</a>’s portfolio.</p>
+      <p class="large"><a href="./index.html"><img src="./kaledi/kal2.jpg" alt=""/></a>{site}’s portfolio uses the original <strong>“<em>kaledi</em>”</strong> style.</p>
+      <p class="large"><a href="./kiute.html"><img src="./kaledi/kili.jpg" alt=""/></a>Click <a href="./kiute.html">here</a> to see {site}’s work in the <strong>“<em>kiute</em>”</strong> style.</p>
+      <p><strong>Monday 12 September 2005</strong><br/>A brand new style!<br/><a href="./index.html">Kaledi</a> joins {site}’s portfolio.</p>
+      <p><strong>Saturday 3 September 2005</strong><br/><img src="./kaledi/key.jpg" alt=""/>{site}’s galleries now support the keyboard and mouse wheel.<br/><a href="?CarlJumper=5847">Try it out</a> in the gallery.</p>
+      <p><strong>Sunday 5 June 2005</strong><br/><a href="./index.html">{site}</a>’s portfolio goes live.</p>
+  </article>
+
+  <!-- 图片按顺序显示。src 为大图，thumb 和 retina 为可选的普通和高清缩略图。
+       caption 可省略。fixed="true" 让说明常显，否则点击图片切换说明。 -->
+  <album id="816" label="Gallery" color="#97cb1e">
+    <image id="5846" title="Cloudberry Lake" width="1536" height="1024"
+           src="kaledi/landscapes/lake-cottage.webp"
+           thumb="kaledi/landscapes/thumbs/lake-cottage.webp" retina="kaledi/landscapes/thumbs/lake-cottage@2x.webp">
+      <caption fixed="true">{title} · <strong>{site}</strong><small>A yellow boat waits by the boathouse.</small></caption>
+    </image>
+    <image id="5847" title="Saltwind Point" width="1024" height="1536"
+           src="kaledi/landscapes/cape-breeze.webp"
+           thumb="kaledi/landscapes/thumbs/cape-breeze.webp" retina="kaledi/landscapes/thumbs/cape-breeze@2x.webp">
+      <caption>{title} · <strong>{site}</strong><small>The path ends where the gulls take off.</small></caption>
+    </image>
+    <image id="5848" title="The Fern Hollow" width="1536" height="1024"
+           src="kaledi/landscapes/moss-bridge.webp"
+           thumb="kaledi/landscapes/thumbs/moss-bridge.webp" retina="kaledi/landscapes/thumbs/moss-bridge@2x.webp">
+      <caption>{title} · <strong>{site}</strong><small>Beyond the bridge, a waterfall catches the sun.</small></caption>
+    </image>
+    <image id="5849" title="Above the Lavender" width="1254" height="1254"
+           src="kaledi/landscapes/balloon-valley.webp"
+           thumb="kaledi/landscapes/thumbs/balloon-valley.webp" retina="kaledi/landscapes/thumbs/balloon-valley@2x.webp">
+      <caption fixed="true">{title} · <strong>{site}</strong><small>Balloons rise with the morning mist. Use the arrows, swipe or scroll to turn the page.</small></caption>
+    </image>
+    <image id="5850" title="Hydrangea Line" width="1536" height="1024"
+           src="kaledi/landscapes/rain-tram.webp"
+           thumb="kaledi/landscapes/thumbs/rain-tram.webp" retina="kaledi/landscapes/thumbs/rain-tram@2x.webp" />
+    <image id="5857" title="Poppy Hill" width="1536" height="1024"
+           src="kaledi/landscapes/poppy-hill.webp"
+           thumb="kaledi/landscapes/thumbs/poppy-hill.webp" retina="kaledi/landscapes/thumbs/poppy-hill@2x.webp" />
+    <image id="5858" title="Seashell Cove" width="1536" height="1024"
+           src="kaledi/landscapes/shell-cove.webp"
+           thumb="kaledi/landscapes/thumbs/shell-cove.webp" retina="kaledi/landscapes/thumbs/shell-cove@2x.webp" />
+    <image id="5859" title="Gardens in the Sky" width="1086" height="1448"
+           src="kaledi/landscapes/sky-garden.webp"
+           thumb="kaledi/landscapes/thumbs/sky-garden.webp" retina="kaledi/landscapes/thumbs/sky-garden@2x.webp" />
+    <image id="5861" title="The Amber Pass" width="1859" height="846"
+           src="kaledi/landscapes/amber-pass.webp"
+           thumb="kaledi/landscapes/thumbs/amber-pass.webp" retina="kaledi/landscapes/thumbs/amber-pass@2x.webp" />
+    <image id="5860" title="October Mill" width="1536" height="1024"
+           src="kaledi/landscapes/maple-mill.webp"
+           thumb="kaledi/landscapes/thumbs/maple-mill.webp" retina="kaledi/landscapes/thumbs/maple-mill@2x.webp" />
+    <image id="5862" title="Winter Express" width="1774" height="887"
+           src="kaledi/landscapes/winter-express.webp"
+           thumb="kaledi/landscapes/thumbs/winter-express.webp" retina="kaledi/landscapes/thumbs/winter-express@2x.webp" />
+    <image id="5864" title="Firefly Bend" width="1536" height="1024"
+           src="kaledi/landscapes/firefly-bend.webp"
+           thumb="kaledi/landscapes/thumbs/firefly-bend.webp" retina="kaledi/landscapes/thumbs/firefly-bend@2x.webp" />
+    <image id="5863" title="Starlight Observatory" width="1536" height="1024"
+           src="kaledi/landscapes/star-hill.webp"
+           thumb="kaledi/landscapes/thumbs/star-hill.webp" retina="kaledi/landscapes/thumbs/star-hill@2x.webp" />
+  </album>
+
+  <!-- animation 使用内置飞鸟动画。panel 是 2 × 2 拼图的位置，左上为 0，右下为 3。 -->
+  <album id="937" label="Multimedia Gallery" color="#c1d821">
+    <animation id="5922" title="Fly to Me Now" width="720" height="405">
+      <caption><strong>fly to me now</strong> preview</caption>
+    </animation>
+    <image id="5928" title="Down to the Bay" src="art/summer.png" panel="0" width="880" height="440" />
+    <image id="5931" title="Among the Cedars" src="art/summer.png" panel="1" width="880" height="440" />
+    <image id="5932" title="August Winds" src="art/summer.png" panel="2" width="880" height="440" />
+    <image id="5926" title="After the Rain" src="art/summer.png" panel="3" width="880" height="440" />
+    <image id="5923" title="First Light" src="art/seasons.png" panel="0" width="880" height="440" />
+    <image id="5924" title="Maple Room" src="art/seasons.png" panel="2" width="880" height="440" />
+    <image id="5925" title="Winter Post" src="art/seasons.png" panel="1" width="880" height="440" />
+    <image id="5927" title="Wish Upon a Star" src="art/seasons.png" panel="3" width="880" height="440" />
+  </album>
+
+  <form id="815" label="Contact" color="#f8b20c" width="240" height="360">
+    <fields name="name" email="email" message="message" />
+    <draft button="draft ›" hint="Save an email draft on this device"
+           subject="{site} portfolio" filename="{site}-draft.eml"
+           incomplete="Please complete the entire form."
+           success="Draft created. Add a recipient in your mail app." />
+  </form>
+
+  <article id="873" label="More about {site}" color="#ff5500" width="360" height="410">
+      <p><strong class="large">Did you know ?</strong></p>
+      <p><strong>{site} Jumps!</strong><br/>You can link directly to any card in {site}’s galleries. Try <a href="?CarlJumper=5859">this one</a> to jump straight to the eighth illustration.</p>
+      <p><strong>{site} Stretches!</strong><br/>Resize the browser window and watch the open picture fit the screen. The other cards stay where you put them unless an edge slips outside the window.</p>
+      <p><strong>{site} remembers!</strong><br/>Drag the white part of a card and let go to send it spinning. Click the colored tab to open it. When you close it, the card returns to the same place and angle. Open a gallery again to pick up where you left off.</p>
+  </article>
+</cards>
