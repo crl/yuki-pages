@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5c5f52">
+  <title>Carl</title>
+  <link rel="icon" href="./kaledi/kal2.jpg">
+  <script defer src="./assets/index-AVnVZuPo.js"></script>
+</head>
+<body>
+  <main aria-label="Carl">
+    <div id="stage" aria-label="Portfolio sections"></div>
+    <button id="logo" aria-controls="options" aria-haspopup="true" aria-expanded="false" title="Sort or shuffle cards">Carl</button>
+    <span id="help">Click the color to open. Drag the white part to spin. Right-click for options.</span>
+  </main>
+  <div id="options" aria-label="Carl options" hidden>
+    <a href="./index.html">:::::: &nbsp;© Carl 2005 &nbsp;::::::</a>
+    <hr>
+    <button id="sort">SORT cards</button>
+    <button id="shuffle">SHUFFLE cards</button>
+    <hr>
+    <button id="sound">Sound on</button>
+    <a href="./kiute.html">Kiute</a>
+  </div>
+  <template id="cover">
+    <div class="cover">
+      <button class="handle" tabindex="-1"></button>
+      <button class="color" aria-expanded="false" aria-describedby="help">
+        <span class="number"></span>
+        <span class="title"></span>
+        <span class="pointer"></span>
+      </button>
+    </div>
+  </template>
+  <template id="page-arrow">
+    <svg viewBox="0 0 44 42" width="44" height="42" fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 11L28 21 18 31" />
+    </svg>
+  </template>
+  <template id="intro">
+    <article class="copy">
+      <p class="large">This is <a href="./index.html">Carl</a>’s portfolio.</p>
+      <p class="large"><a href="./index.html"><img src="./kaledi/kal2.jpg" alt=""></a>Carl’s portfolio uses the original <strong>“<em>kaledi</em>”</strong> style.</p>
+      <p class="large"><a href="./kiute.html"><img src="./kaledi/kili.jpg" alt=""></a>Click <a href="./kiute.html">here</a> to see Carl’s work in the <strong>“<em>kiute</em>”</strong> style.</p>
+      <p><strong>Monday 12 September 2005</strong><br>A brand new style!<br><a href="./index.html">Kaledi</a> joins Carl’s portfolio.</p>
+      <p><strong>Saturday 3 September 2005</strong><br><img src="./kaledi/key.jpg" alt="">Carl’s galleries now support the keyboard and mouse wheel.<br><a href="?CarlJumper=5847">Try it out</a> in the gallery.</p>
+      <p><strong>Sunday 5 June 2005</strong><br><a href="./index.html">Carl</a>’s portfolio goes live.</p>
+    </article>
+  </template>
+  <template id="more">
+    <article class="copy">
+      <p><strong class="large">Did you know ?</strong></p>
+      <p><strong>Carl Jumps!</strong><br>You can link directly to any card in Carl’s galleries. Try <a href="?CarlJumper=5859">this one</a> to jump straight to the eighth illustration.</p>
+      <p><strong>Carl Stretches!</strong><br>Resize the browser window and watch the open picture fit the screen. The other cards stay where you put them unless an edge slips outside the window.</p>
+      <p><strong>Carl remembers!</strong><br>Drag the white part of a card and let go to send it spinning. Click the colored tab to open it. When you close it, the card returns to the same place and angle. Open a gallery again to pick up where you left off.</p>
+    </article>
+  </template>
+  <template id="form">
+    <form aria-label="Contact">
+      <input name="name" required autocomplete="name" placeholder="name" aria-label="name" maxlength="80">
+      <input name="email" required type="email" autocomplete="email" placeholder="email" aria-label="email" maxlength="160">
+      <textarea name="message" required placeholder="message" aria-label="message" maxlength="4000"></textarea>
+      <div><span role="status"></span><button type="submit" title="Save an email draft on this device">draft ›</button></div>
+    </form>
+  </template>
+</body>
+</html>

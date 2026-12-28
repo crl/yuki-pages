@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carl — illustration &amp; photography</title>
+    <link rel="icon" href="./flower.svg">
+    <link rel="preload" href="./art/seaside.png" as="image">
+    <script defer src="./assets/kiute-CYswojcV.js"></script>
+  </head>
+  <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="picture" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m3 17 5-5 4 4 4-5 6 6"/><circle cx="9" cy="9" r="1" fill="currentColor"/>
+      </symbol>
+      <symbol id="camera" viewBox="0 0 24 24">
+        <path d="M3 7h4l2-3h6l2 3h4a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/>
+      </symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 7 9-7"/>
+      </symbol>
+      <symbol id="page" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h10M7 16h5"/>
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+      </symbol>
+      <symbol id="shrink" viewBox="0 0 24 24">
+        <path d="M9 3v6H3m12-6v6h6M3 15h6v6m6 0v-6h6"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m9 6 9 6-9 6Z"/></symbol>
+      <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.5" d="M9 7v10m6-10v10"/></symbol>
+    </svg>
+    <main>
+      <header>
+        <button id="brand" aria-label="Carl home"><img src="./flower.svg" alt="">Carl</button>
+        <div class="tools">
+          <button id="sound" aria-pressed="true">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <span id="sound-label">sound on</span>
+          </button>
+          <button id="fullscreen" aria-label="Full screen" title="Full screen"><svg><use href="#expand"/></svg></button>
+        </div>
+      </header>
+      <div class="frame">
+        <div id="content">
+          <div class="heading">
+            <h1><svg aria-hidden="true"><use href="#picture"/></svg><span>illustration</span></h1>
+            <button id="description" aria-expanded="false" aria-controls="detail">description<span aria-hidden="true"></span></button>
+          </div>
+          <section id="gallery" aria-label="Artwork viewer">
+            <div class="paper">
+              <div id="artwork"></div>
+              <div id="detail" hidden></div>
+            </div>
+            <div class="ribbon">
+              <button id="prev" aria-label="Previous work"><svg><use href="#arrow"/></svg></button>
+              <div id="thumbnails"></div>
+              <button id="next" aria-label="Next work"><svg><use href="#arrow"/></svg></button>
+            </div>
+            <div class="caption">
+              <span id="title" aria-live="polite"></span>
+              <div class="controls">
+                <span id="number"></span>
+                <button id="slideshow" aria-label="Start slideshow"><svg><use href="#play"/></svg></button>
+              </div>
+            </div>
+          </section>
+          <section id="news" hidden aria-label="News"></section>
+          <form id="contact" hidden>
+            <label>Name<input name="name" required maxlength="80" autocomplete="name"></label>
+            <label>Email<input name="email" required type="email" maxlength="160" autocomplete="email"></label>
+            <label>Message<textarea name="message" required maxlength="4000"></textarea></label>
+            <div class="form-bottom"><span role="status">Save a draft to open in your mail app.</span><button type="submit">save draft</button></div>
+          </form>
+        </div>
+        <footer>
+          <small>© Carl 2005</small>
+          <nav aria-label="Portfolio"></nav>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
